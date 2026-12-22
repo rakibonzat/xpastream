@@ -1,0 +1,149 @@
+{
+  "app": "XPA STREAM",
+  "updatedAt": "2026-12-22T01:21:05.825Z",
+  "totalMovies": 2,
+  "movies": [
+    {
+      "id": "1797900965897",
+      "tmdbId": 1003596,
+      "isManual": false,
+      "title": "Avengers: Doomsday",
+      "releaseDate": "2026-12-16",
+      "rating": "6.6",
+      "runtime": "152",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "actors": [
+        {
+          "name": "Robert Downey Jr.",
+          "character": "Victor von Doom",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+        },
+        {
+          "name": "Chris Evans",
+          "character": "Steve Rogers",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+        },
+        {
+          "name": "Chris Hemsworth",
+          "character": "Thor",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+        },
+        {
+          "name": "Pedro Pascal",
+          "character": "Reed Richards / Mr. Fantastic",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+        },
+        {
+          "name": "Paul Rudd",
+          "character": "Scott Lang / Ant-Man",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
+        },
+        {
+          "name": "Anthony Mackie",
+          "character": "Sam Wilson / Captain America",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+        },
+        {
+          "name": "Florence Pugh",
+          "character": "Yelena Belova",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+        },
+        {
+          "name": "Vanessa Kirby",
+          "character": "Sue Storm / Invisible Woman",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
+        },
+        {
+          "name": "Ebon Moss-Bachrach",
+          "character": "Ben Grimm / The Thing",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/bpynXAyo75U5c3nkPHAEGv37OXK.jpg"
+        },
+        {
+          "name": "Wyatt Russell",
+          "character": "John Walker",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/zIldBzXdBWskPZB7x35G2hYEVDo.jpg"
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "bannerUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "streamingLinks": []
+    },
+    {
+      "id": "1797900566954",
+      "tmdbId": 370665,
+      "isManual": false,
+      "title": "Dilwale",
+      "releaseDate": "2015-12-18",
+      "rating": "6.5",
+      "runtime": "158",
+      "genres": [
+        "Crime",
+        "Action",
+        "Comedy"
+      ],
+      "actors": [
+        {
+          "name": "Shah Rukh Khan",
+          "character": "Raj/Kaali",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
+        },
+        {
+          "name": "Kajol",
+          "character": "Meera Malik",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/h4m0TkDuEMCUNaPrQxMRyFb2AQ7.jpg"
+        },
+        {
+          "name": "Varun Dhawan",
+          "character": "Veer",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/gvvXYTpvO0Tu7naCDLL3tInyN2R.jpg"
+        },
+        {
+          "name": "Kriti Sanon",
+          "character": "Ishita",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/go8GUz7poytTvm9P9HNHQ3T84N1.jpg"
+        },
+        {
+          "name": "Boman Irani",
+          "character": "King",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/5J7GiiNar9bg9rGYeA2L30JXE2W.jpg"
+        },
+        {
+          "name": "Johny Lever",
+          "character": "Mani Bhai",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/kohAOhKr4HBln8b9P4i1kmMONyi.jpg"
+        },
+        {
+          "name": "Sanjay Mishra",
+          "character": "Oscar Bhai",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/4MGKohKGU4v9SoXcQKCcC4e4Bpi.jpg"
+        },
+        {
+          "name": "Kabir Bedi",
+          "character": "Dev Malik",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/jTvXd0iXyKa9KBBFOxt9DASK5QG.jpg"
+        },
+        {
+          "name": "Mukesh Tiwari",
+          "character": "Shakti",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/37GTjltEJHpi1lQmLmHKJYTpxjj.jpg"
+        },
+        {
+          "name": "Vinod Khanna",
+          "character": "Randheer Bakshi",
+          "profileUrl": "https://image.tmdb.org/t/p/w185/pwrChfSmvPX4HndI7j3fnAzPvaw.jpg"
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pYgPu6hhOr61knwbestTx4vSdMb.jpg",
+      "bannerUrl": "https://image.tmdb.org/t/p/w1280/axCqDdiznyQxmTO2hjYjDPYHZvO.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=AHuOo1DLcRc",
+      "description": "Raj is a Mafia member. One day he meet a girl (Meera) while chasing by his rival gang and falls in love with her. Later he finds out that this girl is the daughter of the leader of his rival gang. Yet their love story continues until he was shot by his girlfriend upon a deep misunderstanding. After that incident these two lovers lives separate until their siblings fallen in love. With this new love story their paths intertwines again.",
+      "streamingLinks": []
+    }
+  ]
+}
