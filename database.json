@@ -1,6 +1,6 @@
 {
   "app": "XPA STREAM",
-  "updatedAt": "2026-12-22T13:11:31.907Z",
+  "updatedAt": "2026-12-23T01:32:31.644Z",
   "totalMovies": 5,
   "movies": [
     {
@@ -76,13 +76,34 @@
           "streamingLinks": [
             {
               "serverName": "Server 1",
+              "quality": "720p",
+              "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/HSZqVX-_KGyyxTi5.QDxDd5xrX14BsVOPh4SQDorOO2fy0na8RNdnnhxMLlJ7T2DxgRviWni0oHQ0eBZsrewp-8pxxvJc5bPmQYapX6Me3jNtrMdXULs93BpWzSoXwH5P743TbDStCBj3ofFiAwhfmaZFh59hkIT6RJ25ZvKz9Jzp7uhzV7MsN-EroxOXuG8Bw6-uLEuIWVJMHWXGwZc1u2GNxNDt1UHfh2v1hqi0bnQU1VrXKrHLC-FCFbJZNor4CRUbC9NH-JUzc0cOBkjkQL84eJLJSXgvuiUgGKPf5Ur4ybIexbm71KiJC1iv3_n_jgVYyO4UT8cFEyrshQp8blPqXNwhV7qujYmrQ20xZTd78bj44vpDhDWZDcz7CRtLqwblECPpnJebv5UftDoW0gqPSITUzV5BZzwmvbA0RDbrcZOvfx_gwsXhlSsC9dGNAqBIWUTEAzH8fFHUtcbADIEydLntuQnbOnLZFEO1sdB5aIXO1dRdFL-prAE3lTDvjFc.4rMmnenQBONl9qFbedvV4w",
+              "probe": {
+                "alive": true,
+                "pingMs": 460,
+                "startupMs": 1956,
+                "latencyMs": 460,
+                "width": 1280,
+                "height": 720,
+                "resolution": "1280×720",
+                "qualityTag": "HD",
+                "audioTag": "Dual",
+                "audioCount": 2,
+                "audioLanguages": [
+                  "Hindi",
+                  "English"
+                ]
+              }
+            },
+            {
+              "serverName": "Server 2",
               "quality": "480p",
               "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/50XZMS0xSMjYv85D.KlEHCC3Yv9Ro28uzD8pSvyBMCxNEgJf55wCXgrlYoiozzbWatV_zHl_aqIplq5kp53gkEW7J-Ewh-5gicszLa9OIZ0DAev5pIUEuw4gMM0SjOcGmaHkqjMb1GADgAbL79ISRYmJAw25umClvGlhoQ9EzC1DsLrpaTUg94VwloQ8oKEZ4aoAtEkivxRNXuCcMfhgOgwDu9u1oC82hzgNCOlm90ZxScxzWbPw0ABeBcL8pSB3n38sqQuNSPGKt6BWomm9bW8bN0UE6bhq9OdPyZXe0RfNranDkhiA91WMlv85NqtkjGfBfCcgahZZvGO8xIC20vMhlFN35HpSTuOBQAngZssyBfn-yRKcJyaXzFIat_dtKJvewjXS9yCnniDVnvH6DcReY9Rtudr4MpkhgilDlbUal9A7kndJ-cnK41uV_CQqUhYsyE9nT7nloicPMuDmOCVdt7Ibkdm5Jz-YiqnXwTk4iZok_CBQQ1zvIfTX0ALzp-ASX070.myM6xEEQNQcQZCwgIY8KrA",
               "probe": {
                 "alive": true,
-                "pingMs": 121,
-                "startupMs": 3309,
-                "latencyMs": 121,
+                "pingMs": 902,
+                "startupMs": 2032,
+                "latencyMs": 902,
                 "width": 720,
                 "height": 406,
                 "resolution": "720×406",
@@ -93,27 +114,6 @@
                   "Hindi",
                   "English",
                   "Japanese"
-                ]
-              }
-            },
-            {
-              "serverName": "Server 2",
-              "quality": "720p",
-              "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/HSZqVX-_KGyyxTi5.QDxDd5xrX14BsVOPh4SQDorOO2fy0na8RNdnnhxMLlJ7T2DxgRviWni0oHQ0eBZsrewp-8pxxvJc5bPmQYapX6Me3jNtrMdXULs93BpWzSoXwH5P743TbDStCBj3ofFiAwhfmaZFh59hkIT6RJ25ZvKz9Jzp7uhzV7MsN-EroxOXuG8Bw6-uLEuIWVJMHWXGwZc1u2GNxNDt1UHfh2v1hqi0bnQU1VrXKrHLC-FCFbJZNor4CRUbC9NH-JUzc0cOBkjkQL84eJLJSXgvuiUgGKPf5Ur4ybIexbm71KiJC1iv3_n_jgVYyO4UT8cFEyrshQp8blPqXNwhV7qujYmrQ20xZTd78bj44vpDhDWZDcz7CRtLqwblECPpnJebv5UftDoW0gqPSITUzV5BZzwmvbA0RDbrcZOvfx_gwsXhlSsC9dGNAqBIWUTEAzH8fFHUtcbADIEydLntuQnbOnLZFEO1sdB5aIXO1dRdFL-prAE3lTDvjFc.4rMmnenQBONl9qFbedvV4w",
-              "probe": {
-                "alive": true,
-                "pingMs": 129,
-                "startupMs": 2219,
-                "latencyMs": 129,
-                "width": 1280,
-                "height": 720,
-                "resolution": "1280×720",
-                "qualityTag": "HD",
-                "audioTag": "Dual",
-                "audioCount": 2,
-                "audioLanguages": [
-                  "Hindi",
-                  "English"
                 ]
               }
             }
@@ -126,13 +126,34 @@
           "streamingLinks": [
             {
               "serverName": "Server 1",
+              "quality": "720p",
+              "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/Pr43yn9vEBkcGkLv.FosrwQqsY-nr19aAlaVEZouRUGo1u0B1fU52tHBaOb7KbSmQmn0OzNnJLhmckIx47MzsEXQdnLFnpDoGTjiVqgG91AX8b37EDIdix4dkvkcJnIn6_rTzRaUCSPd1PxGQ65JV1NQpNDhshDf3ODlyvsXube79g589sG-lMkM7VNfldLI2Nk7bC5k9hdjgf76LUqGUYd2-T3NYXBk57fpC-OL5yD-iecHEmpkxuIQ_mWInCPc4xou-5Bb0Ss-osZzz7PPXPhWZFClvsYeqI2SGdv-8XUH4p2QkiCAviFXNBvQntIr3a5-WX1YOtj6zDhDQbuYWXQvxa-yRV1YuXLF0Qz0UbZ02h4CkxYTUq4kDm2d5_jUceVRLRkZlOr-H7sF8mceVLnCtIKNqbROW3-zHuJQLXTa0Uzp3KRg3NcPC8QX6_3qcBaf7RnR1PMotMPi_rlvdgSt9iC-MBX17CIQFEIMkNWDDLEskY2teSf5G_4yd07GgGDzr1vtlyavyOg.vfUiyyT8rXDia6OVKB1NjQ",
+              "probe": {
+                "alive": true,
+                "pingMs": 80,
+                "startupMs": 2008,
+                "latencyMs": 80,
+                "width": 1280,
+                "height": 720,
+                "resolution": "1280×720",
+                "qualityTag": "HD",
+                "audioTag": "Dual",
+                "audioCount": 2,
+                "audioLanguages": [
+                  "Hindi",
+                  "English"
+                ]
+              }
+            },
+            {
+              "serverName": "Server 2",
               "quality": "480p",
               "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/vieIephbcc35i5WL.pjuf91UQeEy9nzXCRuvdnxNpfJFg5GidiQ4PUPkI5hh1MV1hihvaiYq8hBBMzzCZex9hvuez6-d2EOAxGbA0YjvI-N1V5GPergrv7syToNshWqnsS3OJATEL0SmmPHzc_JOD08tZi0UhkYuxg7IZPBpaQxkQoUl7BouSq1iGLfwhss5Zqp72RWXiMdBhHYUcJx67P5qnG2CCx0-unkXGh-70jO7PjcJm5iIiY6skqNJFVsNalJTSSTOa4UsZaHVRkpZFaiFmh_y9kZ7VB-61DOjg2RcXoHjNPdOSXNO-budiECjFYjOGnovQnUMJjN2qzAj12wDaFb_3DoSqQdROswCLRoBPJDV5dYI8FBT6HXNLdOwho-Nf0VKGOch5L4G57siBE2rY97zcFVfNx-W753ElamTL64GXBmRTP9HFZbcZu00_ZYRdTBBaZ-cJrFb5BJMQPu2fUQlJLctsCUuiY6qq0I5dp-8I5IeDOFLuBoKHdpIWhxWDvXzYML1hUfy56A.7aU8jjH1phjE4JGpBJOCxw",
               "probe": {
                 "alive": true,
-                "pingMs": 83,
-                "startupMs": 2353,
-                "latencyMs": 83,
+                "pingMs": 366,
+                "startupMs": 1306,
+                "latencyMs": 366,
                 "width": 720,
                 "height": 406,
                 "resolution": "720×406",
@@ -143,27 +164,6 @@
                   "Hindi",
                   "English",
                   "Japanese"
-                ]
-              }
-            },
-            {
-              "serverName": "Server 2",
-              "quality": "720p",
-              "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/Pr43yn9vEBkcGkLv.FosrwQqsY-nr19aAlaVEZouRUGo1u0B1fU52tHBaOb7KbSmQmn0OzNnJLhmckIx47MzsEXQdnLFnpDoGTjiVqgG91AX8b37EDIdix4dkvkcJnIn6_rTzRaUCSPd1PxGQ65JV1NQpNDhshDf3ODlyvsXube79g589sG-lMkM7VNfldLI2Nk7bC5k9hdjgf76LUqGUYd2-T3NYXBk57fpC-OL5yD-iecHEmpkxuIQ_mWInCPc4xou-5Bb0Ss-osZzz7PPXPhWZFClvsYeqI2SGdv-8XUH4p2QkiCAviFXNBvQntIr3a5-WX1YOtj6zDhDQbuYWXQvxa-yRV1YuXLF0Qz0UbZ02h4CkxYTUq4kDm2d5_jUceVRLRkZlOr-H7sF8mceVLnCtIKNqbROW3-zHuJQLXTa0Uzp3KRg3NcPC8QX6_3qcBaf7RnR1PMotMPi_rlvdgSt9iC-MBX17CIQFEIMkNWDDLEskY2teSf5G_4yd07GgGDzr1vtlyavyOg.vfUiyyT8rXDia6OVKB1NjQ",
-              "probe": {
-                "alive": true,
-                "pingMs": 242,
-                "startupMs": 2244,
-                "latencyMs": 242,
-                "width": 1280,
-                "height": 720,
-                "resolution": "1280×720",
-                "qualityTag": "HD",
-                "audioTag": "Dual",
-                "audioCount": 2,
-                "audioLanguages": [
-                  "Hindi",
-                  "English"
                 ]
               }
             }
@@ -541,9 +541,9 @@
               "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/Y5_r-tKYlUAT53hF.1WQHOea3mpgcR48JsTkIXNnDuTBO3MZQUbqdGlL0VMfTbbIhXDCPVc4L9vjrhvfjbs9Hs6LfNwZzKTbBVpFnOShDSgTd-9NEQzPqOErvEaAV5Wwd4VHo3N6feo6s5bJ6bO9H0nXWw-eQ4krvFCuuh5-ngj6-5a2cAEAsv_SN-vzKAdgHVBFiMEFdiywKoa9tSAXPbh3RRQVOD85hLbj1v4L-twvpFDh2bV_r2MM4-zBAop6laVFsoPYzDd6Yzuz94_EEkSD0tKX8jxKj6zzN-M36WbaweaE-6hBw8_qmaEQxTKnrRmMQnI4c1Jn_3RcqMkBsRIlTTlzjNa1CruzgM5cAGdtIa-0uAuPHQiD6KpisDpsHcGcB406QAGZM1abfyxtoFzaYxMXcEiKsD4mOitAl11qbSOkdVUDMTzslFAqyAVcFG1qrQuNfuJKLrfuTWOm970Vg1MvbozQXpwd3cz1ug0l7sEbngJEkpEIJ8etLtodVh6-fACAZjwTsSiVJwA.idXdfB39xky8plJpxhf4-g",
               "probe": {
                 "alive": true,
-                "pingMs": 215,
-                "startupMs": 3223,
-                "latencyMs": 215,
+                "pingMs": 156,
+                "startupMs": 2813,
+                "latencyMs": 156,
                 "width": 1920,
                 "height": 1080,
                 "resolution": "1920×1080",
@@ -563,9 +563,9 @@
               "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/qQo2uISuvXOFeUhx.YNPOxyksqkMZsGOrE9DuW9cJQZb051Jz6TjVYMmzXvgDTHB4wbuTXLpKtiftiqpVDbTDQTUwtG50RQTgUpoVcCvvcZIceBC0U1u-wQslzymbfSeZdvRKZ3VrMRCzq0sMjne2kH0Md_F5m0IhcL-q1NzfzEpPVGb5FymfuljWdhJC-GYCEIjChkntAeU5KhXTZI1X-7qonG_4Gv2sw-QgLGQXsoSaSS2yxSDaOtPOKXF3coqC02tT3zJVRejxHUSsihDqVurg6k8pp2q8aJysS7MO4hEKenxcTUtI05Q43ODd_WMPHzOTOsbOTIy2XXAn_tNDGgbebKiy0tVCEjscDYs4PNn2qpRHm8jX82u3-ZpP8dzObm8OeU85PZY7E3OT0icliAA6EW6D8QIYGtPOgtqwGBLid4DFrFUXB4eGgcK0buMdgP8DTfl0Rb2fzj3j5ERv1MuYWbAaxTMKY6vIpLVrlo7WqzmczcTOh5aao2iPZes.pfkWaFCcsg3c4_LWoa8KHg",
               "probe": {
                 "alive": true,
-                "pingMs": 233,
-                "startupMs": 1172,
-                "latencyMs": 233,
+                "pingMs": 873,
+                "startupMs": 998,
+                "latencyMs": 873,
                 "width": 720,
                 "height": 406,
                 "resolution": "720×406",
@@ -601,9 +601,9 @@
               "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/iIQU0iuOAXJOCoTb.D7j1Iixr2-ug0p_pHqOtWN4FziOkDj3JhnIKeYa7C0GhjLFWEl7JNOMgmx_6fXXK8hu24EsGyQcP49l0RyW_Mj8T5aOXx3M89-BHyErZA1dfgwSg6y_mBHxPgQndnEqp1XJnLwaQfrmIoLaScYEeFp__IzLPHDoLGQIxeYOhGCJ2OZfxoySNBFF8f3_K-7fsEcranpVPWUJ6hRGdMZCfbBvEdTJHwk-DFMd3_zBS7V5d0jtLhkyn5gabqb2sQUmnXi8Nlv1xf8JIx_9JqkP2wHSBuvYAeJ9pKzmrkotxPjxVOQcxxybEwtj-UxVyx0FaAMpBWlluc8_pweSdoyodiZLeamHANUiB0ztInAGKsH1-1Cy3mvchoK0_K6YaEEXp9EWqK9Ekww7XbkLmJi7T3grnASxjWgZ6blxGPD_7nIOE_xXPMoSwk5CMorHzfeY0mxl4aSTnV53EGddTsU2J97CkA5o93yXNp0c5UPmGssKoAKNa7vJoJl3EYjQPz3seCGMcIkn4HTXm.ZcxcOMH1NyzVulw0d6kMOA",
               "probe": {
                 "alive": true,
-                "pingMs": 72,
-                "startupMs": 3024,
-                "latencyMs": 72,
+                "pingMs": 64,
+                "startupMs": 3255,
+                "latencyMs": 64,
                 "width": 1920,
                 "height": 1080,
                 "resolution": "1920×1080",
@@ -623,9 +623,9 @@
               "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/WnC_KGf8Cd9f2ieF.peDJIJR39DBqGHO59fAaOUPND2G4o_Dz5A6NioofnjUb-v5Vkfx4OyJ9ZE6qs7dqrbqzJaaH6uMHh_ICdX433KoL43FD4TWJSaIKW0tRcWSX1-JSlzL1X-zUhebTu1Nwacbgsrl81R6rVZToMd8MB7xc7hgGqXEirrdXOcLK70Lo8Kgx2KVyW-ERIlq4BZ2v9lCWxZWwlJ3AlprM211NsuBf6WQdDsZ3XTy81Q1Az-kTVuAgQX-4MoQDhBhFHC_40PoNz1juBApaRbuXzKX6k6tism_s0k8XrfcuCTEKtTu7d0L8HjFwjYHoPrk4imHMzk_YMjQyjQkE9gM18Zy8Ao8qQsOsYm5p99wSl0dqwWg2OAbjGHVlHFTDg0njAmmZPSe9m5p0giQXoKlpsF9N2k04G14Xz0ONrGYl3bQGD9FW-uskZOXd0rs9vRLf9F-y7XBviH_4TX-cRNDe1zHs70W1Vq-JLAOi2KfHbPZrH-qMS3MuV4frXQCJ.dvFgAAoSPC0iv7iivwYpVw",
               "probe": {
                 "alive": true,
-                "pingMs": 73,
-                "startupMs": 1162,
-                "latencyMs": 73,
+                "pingMs": 291,
+                "startupMs": 1029,
+                "latencyMs": 291,
                 "width": 720,
                 "height": 406,
                 "resolution": "720×406",
@@ -935,17 +935,17 @@
       "streamingLinks": [
         {
           "serverName": "Server 1",
-          "quality": "1080p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/omcfHgJx/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20SpiderMan.2007.1080p.Dual%5BHindi-English%5D.AAC.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520SpiderMan.2007.1080p.Dual%255BHindi-English%255D.AAC.h264.ESub.mkv&X-Amz-Signature=154d1f406d327d51c9f59b190ab3b7dc77610962799917b9932c2a65c7643534",
+          "quality": "720p",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/uxsTgRZ2/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2007.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2007.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=cf65484fb46be24b4efaef12390a676695f71149b4edc08c5bebd6f990efa3c2",
           "probe": {
             "alive": true,
-            "pingMs": 164,
-            "startupMs": 1268,
-            "latencyMs": 164,
-            "width": 1920,
-            "height": 800,
-            "resolution": "1920×800",
-            "qualityTag": "FHD",
+            "pingMs": 113,
+            "startupMs": 1054,
+            "latencyMs": 113,
+            "width": 1280,
+            "height": 528,
+            "resolution": "1280×528",
+            "qualityTag": "HD",
             "audioTag": "Dual",
             "audioCount": 2,
             "audioLanguages": [
@@ -956,53 +956,13 @@
         },
         {
           "serverName": "Server 2",
-          "quality": "1080p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/omcfHgJx/stream.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20SpiderMan.2007.1080p.Dual%5BHindi-English%5D.AAC.h264.ESub.mp4%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520SpiderMan.2007.1080p.Dual%255BHindi-English%255D.AAC.h264.ESub.mp4&X-Amz-Signature=7ec98774c1618c51447fa89d695dfcd46faaa7703f7a88a0ff20787da2707b64",
-          "probe": {
-            "alive": true,
-            "pingMs": 188,
-            "startupMs": 703,
-            "latencyMs": 188,
-            "width": 1920,
-            "height": 800,
-            "resolution": "1920×800",
-            "qualityTag": "FHD",
-            "audioTag": "Hindi",
-            "audioCount": 1,
-            "audioLanguages": [
-              "Hindi"
-            ]
-          }
-        },
-        {
-          "serverName": "Server 3",
-          "quality": "720p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/uxsTgRZ2/stream.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2007.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mp4%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2007.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mp4&X-Amz-Signature=e8b3fa9e0821592a72f9680c8430e9854e51372649a2e8d4ed8281e73a80089d",
-          "probe": {
-            "alive": true,
-            "pingMs": 204,
-            "startupMs": 602,
-            "latencyMs": 204,
-            "width": 1280,
-            "height": 528,
-            "resolution": "1280×528",
-            "qualityTag": "HD",
-            "audioTag": "Hindi",
-            "audioCount": 1,
-            "audioLanguages": [
-              "Hindi"
-            ]
-          }
-        },
-        {
-          "serverName": "Server 4",
           "quality": "480p",
-          "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/HrSYd326nmXZQ1q2.z-BqeSxiWJxrLakvGe_MGQ2U46oRfl-iwr4FdF4zbxA1ZbnBC-qoJxONrXBLs_u9fCL-SKdPkUCHYAOs5whawSkMXnJlpt0-wHlH-xNiSn0eyym3fIpvut5LyiFqam-qpQPsCEpNFdNIKcIBSGHBW2aNMZ8M8TcmmGtQVLM7hLBlKSyxfD2rc0kbc2MbwiEkoX17figseaZkjxsoZPrvMsT58nEKqRfYseQ_0obt8okOg0EJDhpOctAa_xPQMVJkJk0ePLwDGqdlUMnHbvNawb5u-gRNoBUe82hP1qpC5M55hNrF5bsBSWecAXpMktOkvumj-nJT1NjU8B5kRsHkwDbPCeRXebKqh-uZ-TEFopOMy-2roBlUb8zFuen2I-Kz0eRjAMuKq2kkO3-jlBv5F6PyWFRR0zg1wQMMY14IzvinTRbOyX75Z6sR7SFRC-mhuu4nE8IbPNDku2svFgtI8mR-NB7fpddChuXeAq1IqshwBZ3yzSzd6xCc2OtfwghS7w2huIAW1fI7lDc74HTTYgFZe9elUoDVhms4F3OAejVxLTvAexEIZg4DvKNy9bJasCdfTxmm0SaMNdsM74FSNGywmz5isWVpgWedbU6CjH1K-OFeRim71BDf_zw-YRkVS99StAKggE36JUwr3ZT8A5m7tMlKhBcMj4Plsvtp1aDGCGDOOYou0CmrEB_x.xAW71RqAnQ8lifG66_W4PA",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/5xq3wq4Q/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2007.480p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2007.480p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=383af6f645162cbf338a3d0023813599c0194b7be56f29314bb39d011fd6480a",
           "probe": {
             "alive": true,
-            "pingMs": 380,
-            "startupMs": 1462,
-            "latencyMs": 380,
+            "pingMs": 125,
+            "startupMs": 1224,
+            "latencyMs": 125,
             "width": 720,
             "height": 300,
             "resolution": "720×300",
@@ -1016,18 +976,58 @@
           }
         },
         {
-          "serverName": "Server 5",
+          "serverName": "Server 3",
           "quality": "720p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/uxsTgRZ2/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2007.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2007.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=cf65484fb46be24b4efaef12390a676695f71149b4edc08c5bebd6f990efa3c2",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/uxsTgRZ2/stream.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2007.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mp4%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2007.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mp4&X-Amz-Signature=e8b3fa9e0821592a72f9680c8430e9854e51372649a2e8d4ed8281e73a80089d",
           "probe": {
             "alive": true,
-            "pingMs": 480,
-            "startupMs": 1255,
-            "latencyMs": 480,
+            "pingMs": 146,
+            "startupMs": 687,
+            "latencyMs": 146,
             "width": 1280,
             "height": 528,
             "resolution": "1280×528",
             "qualityTag": "HD",
+            "audioTag": "Hindi",
+            "audioCount": 1,
+            "audioLanguages": [
+              "Hindi"
+            ]
+          }
+        },
+        {
+          "serverName": "Server 4",
+          "quality": "1080p",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/omcfHgJx/stream.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20SpiderMan.2007.1080p.Dual%5BHindi-English%5D.AAC.h264.ESub.mp4%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520SpiderMan.2007.1080p.Dual%255BHindi-English%255D.AAC.h264.ESub.mp4&X-Amz-Signature=7ec98774c1618c51447fa89d695dfcd46faaa7703f7a88a0ff20787da2707b64",
+          "probe": {
+            "alive": true,
+            "pingMs": 183,
+            "startupMs": 618,
+            "latencyMs": 183,
+            "width": 1920,
+            "height": 800,
+            "resolution": "1920×800",
+            "qualityTag": "FHD",
+            "audioTag": "Hindi",
+            "audioCount": 1,
+            "audioLanguages": [
+              "Hindi"
+            ]
+          }
+        },
+        {
+          "serverName": "Server 5",
+          "quality": "1080p",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/omcfHgJx/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20SpiderMan.2007.1080p.Dual%5BHindi-English%5D.AAC.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520SpiderMan.2007.1080p.Dual%255BHindi-English%255D.AAC.h264.ESub.mkv&X-Amz-Signature=154d1f406d327d51c9f59b190ab3b7dc77610962799917b9932c2a65c7643534",
+          "probe": {
+            "alive": true,
+            "pingMs": 320,
+            "startupMs": 1209,
+            "latencyMs": 320,
+            "width": 1920,
+            "height": 800,
+            "resolution": "1920×800",
+            "qualityTag": "FHD",
             "audioTag": "Dual",
             "audioCount": 2,
             "audioLanguages": [
@@ -1039,12 +1039,12 @@
         {
           "serverName": "Server 6",
           "quality": "480p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/5xq3wq4Q/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2007.480p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2007.480p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=383af6f645162cbf338a3d0023813599c0194b7be56f29314bb39d011fd6480a",
+          "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/HrSYd326nmXZQ1q2.z-BqeSxiWJxrLakvGe_MGQ2U46oRfl-iwr4FdF4zbxA1ZbnBC-qoJxONrXBLs_u9fCL-SKdPkUCHYAOs5whawSkMXnJlpt0-wHlH-xNiSn0eyym3fIpvut5LyiFqam-qpQPsCEpNFdNIKcIBSGHBW2aNMZ8M8TcmmGtQVLM7hLBlKSyxfD2rc0kbc2MbwiEkoX17figseaZkjxsoZPrvMsT58nEKqRfYseQ_0obt8okOg0EJDhpOctAa_xPQMVJkJk0ePLwDGqdlUMnHbvNawb5u-gRNoBUe82hP1qpC5M55hNrF5bsBSWecAXpMktOkvumj-nJT1NjU8B5kRsHkwDbPCeRXebKqh-uZ-TEFopOMy-2roBlUb8zFuen2I-Kz0eRjAMuKq2kkO3-jlBv5F6PyWFRR0zg1wQMMY14IzvinTRbOyX75Z6sR7SFRC-mhuu4nE8IbPNDku2svFgtI8mR-NB7fpddChuXeAq1IqshwBZ3yzSzd6xCc2OtfwghS7w2huIAW1fI7lDc74HTTYgFZe9elUoDVhms4F3OAejVxLTvAexEIZg4DvKNy9bJasCdfTxmm0SaMNdsM74FSNGywmz5isWVpgWedbU6CjH1K-OFeRim71BDf_zw-YRkVS99StAKggE36JUwr3ZT8A5m7tMlKhBcMj4Plsvtp1aDGCGDOOYou0CmrEB_x.xAW71RqAnQ8lifG66_W4PA",
           "probe": {
             "alive": true,
-            "pingMs": 1148,
-            "startupMs": 1161,
-            "latencyMs": 1148,
+            "pingMs": 429,
+            "startupMs": 1256,
+            "latencyMs": 429,
             "width": 720,
             "height": 300,
             "resolution": "720×300",
@@ -1132,21 +1132,22 @@
       "streamingLinks": [
         {
           "serverName": "Server 1",
-          "quality": "720p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/XCQ9DiUg/stream.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2004.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mp4%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2004.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mp4&X-Amz-Signature=49572446989e6ad0e50e5847eee6ecec11d65e0a4538a06932539557993bf998",
+          "quality": "480p",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/AhqL5JQd/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2004.480p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2004.480p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=b928a2e66ea7ceb8884b983f626ff5f56ad761f24f064a7a42e40cdade6b449b",
           "probe": {
             "alive": true,
-            "pingMs": 130,
-            "startupMs": 573,
-            "latencyMs": 130,
-            "width": 1280,
-            "height": 534,
-            "resolution": "1280×534",
-            "qualityTag": "HD",
-            "audioTag": "Hindi",
-            "audioCount": 1,
+            "pingMs": 121,
+            "startupMs": 1099,
+            "latencyMs": 121,
+            "width": 720,
+            "height": 304,
+            "resolution": "720×304",
+            "qualityTag": "SD",
+            "audioTag": "Dual",
+            "audioCount": 2,
             "audioLanguages": [
-              "Hindi"
+              "Hindi",
+              "English"
             ]
           }
         },
@@ -1156,9 +1157,9 @@
           "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/XCQ9DiUg/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2004.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2004.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=e1b75020d54767ba795ad2ccf387f3bd44e97a68cb778a2ece541b8839b6c405",
           "probe": {
             "alive": true,
-            "pingMs": 178,
-            "startupMs": 1457,
-            "latencyMs": 178,
+            "pingMs": 128,
+            "startupMs": 1185,
+            "latencyMs": 128,
             "width": 1280,
             "height": 534,
             "resolution": "1280×534",
@@ -1173,22 +1174,21 @@
         },
         {
           "serverName": "Server 3",
-          "quality": "480p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/AhqL5JQd/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2004.480p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2004.480p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=b928a2e66ea7ceb8884b983f626ff5f56ad761f24f064a7a42e40cdade6b449b",
+          "quality": "720p",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/XCQ9DiUg/stream.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2004.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mp4%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2004.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mp4&X-Amz-Signature=49572446989e6ad0e50e5847eee6ecec11d65e0a4538a06932539557993bf998",
           "probe": {
             "alive": true,
-            "pingMs": 223,
-            "startupMs": 1379,
-            "latencyMs": 223,
-            "width": 720,
-            "height": 304,
-            "resolution": "720×304",
-            "qualityTag": "SD",
-            "audioTag": "Dual",
-            "audioCount": 2,
+            "pingMs": 144,
+            "startupMs": 700,
+            "latencyMs": 144,
+            "width": 1280,
+            "height": 534,
+            "resolution": "1280×534",
+            "qualityTag": "HD",
+            "audioTag": "Hindi",
+            "audioCount": 1,
             "audioLanguages": [
-              "Hindi",
-              "English"
+              "Hindi"
             ]
           }
         },
@@ -1198,9 +1198,9 @@
           "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/Mh8FnwkD/stream.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2004.1080p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mp4%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2004.1080p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mp4&X-Amz-Signature=a2369a2b75121705a94196a2b04eca97f91f86baf0f844f4440a38d5fdcb6986",
           "probe": {
             "alive": true,
-            "pingMs": 225,
-            "startupMs": 3365,
-            "latencyMs": 225,
+            "pingMs": 165,
+            "startupMs": 1496,
+            "latencyMs": 165,
             "width": 1918,
             "height": 800,
             "resolution": "1918×800",
@@ -1214,17 +1214,17 @@
         },
         {
           "serverName": "Server 5",
-          "quality": "720p",
-          "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/7mIbzEMm73C-NqmT.iX34TjTQb3-uyjbtas2IYkCJ4pR14oJ4QB-Gpk4tbmewnlfKfgNWykbUuZAWn_RHtWPQ24s3pMoulzougBgN9c5UfUPyUavT4GptJz_iDeBP5JoIQhXrUjG85MHu80k4ujgDEhEM1eh91C7HqJpw8Xx0qUb6hVcEX-nHUTVsz9Jw4mcQvFJacbj8iLs6hoQ3-S8m1_oS-enJthiB4Dg9QMVgH_EfCE9sF0glCH6l_bFU0-0mDJMcrQepwf4h8YuFByChHgcMpT2HEZ59bPqOlnwzRfL2vbNY4JYvtn608E1B7mXiVLi2G-g0P9vylvzKSH4vybeRmBfBcUIfWi7kWgrQf2QbWTesFpXC9jYN6WVnBJf1gPFHH1mJ0HqBuLQaQ2JrGQFWWRfdNL5AHvGPCQyG-nsW7rV3r9gtNs0ImIvhB3fmC7prqJF3niYBPxu8RQhooznbmDWycH8AfuX1ZhUfwB6cJNdSBNM3bgFyHvvhW7NddtpC0quxyM6U75dDffjIeGHbwnSQroz4btGMxmZ9euEflr08LrLNop05PJUOjeM3G6Kuxlk28LeQPahgdBEECneUwGnZbIrM2QGPteJp6EoGeNup6ytt7oaJ1REJpW96mQ5AMlkH1D6l-77VQNB5c-M00tHeDQ_Go7_KoK4j0eNwt7ivsWYbo4rJLpciLh4gTNODRxfKHUyM.M410nkia_QTGJqwxSX3nxg",
+          "quality": "480p",
+          "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/g7DhFKPjfVd9lill.TlF9coY4rcNm80Lhmy4Vfdrs6IbPOHEy6xOh5V_cYbt9Z-xARkvXF2sOOpvnT7ohvPMRERLIbVoGzRCRjDUiQabjivWeM1ZrRF9sTq9TF4p6uSw-7dWu6GpjELhwQJ8PR-cXjLG7lhSbq12cDtAlR1TZCqjzkd5rrjVFy8F9UpC4MTXdjhVp-U-WiZypcECTquQo-IDYGl3JFdtvXsd7uca-bsXIlexBhuSb2nm8925E5e8uGYWT1EJ2XLjZMDm2WLN72vCoNuyGbbw6K2Lm-mFZVMUgjWkvx8xaZYtuxmo5XOkkU5NPshwUzSESh2Hpw1qa7LG1BD62lZOO0SF9cuKz-Gi-vGwl2HMyCup5f9upEYn8yUQ2yE5weOv5VuSuQ_mK04aiDku-tOZ7qopjc4vxlE0HFZDi8D0XOUUInwymTzxs3xDTupZl19w4EiSo0opzIphx6TXyHt8CPKZsQQ3sDfIWwlAZFpZ9aV2ND9DS8zg9qPLbM3jb10p7Osq6i1u4cBkG50gGML84YLg7ibT0h0LpQaAqWgQh_DBZ2F3AbTJwdf_luPc11BbLudCZI_pqi8vNgxHBEE9XtAbN-dUDLclwNkpeO2_Z_B0t2kLEENrE2p9nZrcoOCwwcYRpl5uTPcZQfBR4IJHmyWU3fBuQmzrmzxyvdtHM-ebnmFD2X1jvm-xqHkKlPts5.z62qr88Im_sZw3c0VdB60w",
           "probe": {
             "alive": true,
-            "pingMs": 357,
-            "startupMs": 1501,
-            "latencyMs": 357,
-            "width": 1280,
-            "height": 534,
-            "resolution": "1280×534",
-            "qualityTag": "HD",
+            "pingMs": 322,
+            "startupMs": 1770,
+            "latencyMs": 322,
+            "width": 720,
+            "height": 304,
+            "resolution": "720×304",
+            "qualityTag": "SD",
             "audioTag": "Dual",
             "audioCount": 2,
             "audioLanguages": [
@@ -1235,17 +1235,17 @@
         },
         {
           "serverName": "Server 6",
-          "quality": "480p",
-          "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/g7DhFKPjfVd9lill.TlF9coY4rcNm80Lhmy4Vfdrs6IbPOHEy6xOh5V_cYbt9Z-xARkvXF2sOOpvnT7ohvPMRERLIbVoGzRCRjDUiQabjivWeM1ZrRF9sTq9TF4p6uSw-7dWu6GpjELhwQJ8PR-cXjLG7lhSbq12cDtAlR1TZCqjzkd5rrjVFy8F9UpC4MTXdjhVp-U-WiZypcECTquQo-IDYGl3JFdtvXsd7uca-bsXIlexBhuSb2nm8925E5e8uGYWT1EJ2XLjZMDm2WLN72vCoNuyGbbw6K2Lm-mFZVMUgjWkvx8xaZYtuxmo5XOkkU5NPshwUzSESh2Hpw1qa7LG1BD62lZOO0SF9cuKz-Gi-vGwl2HMyCup5f9upEYn8yUQ2yE5weOv5VuSuQ_mK04aiDku-tOZ7qopjc4vxlE0HFZDi8D0XOUUInwymTzxs3xDTupZl19w4EiSo0opzIphx6TXyHt8CPKZsQQ3sDfIWwlAZFpZ9aV2ND9DS8zg9qPLbM3jb10p7Osq6i1u4cBkG50gGML84YLg7ibT0h0LpQaAqWgQh_DBZ2F3AbTJwdf_luPc11BbLudCZI_pqi8vNgxHBEE9XtAbN-dUDLclwNkpeO2_Z_B0t2kLEENrE2p9nZrcoOCwwcYRpl5uTPcZQfBR4IJHmyWU3fBuQmzrmzxyvdtHM-ebnmFD2X1jvm-xqHkKlPts5.z62qr88Im_sZw3c0VdB60w",
+          "quality": "720p",
+          "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/7mIbzEMm73C-NqmT.iX34TjTQb3-uyjbtas2IYkCJ4pR14oJ4QB-Gpk4tbmewnlfKfgNWykbUuZAWn_RHtWPQ24s3pMoulzougBgN9c5UfUPyUavT4GptJz_iDeBP5JoIQhXrUjG85MHu80k4ujgDEhEM1eh91C7HqJpw8Xx0qUb6hVcEX-nHUTVsz9Jw4mcQvFJacbj8iLs6hoQ3-S8m1_oS-enJthiB4Dg9QMVgH_EfCE9sF0glCH6l_bFU0-0mDJMcrQepwf4h8YuFByChHgcMpT2HEZ59bPqOlnwzRfL2vbNY4JYvtn608E1B7mXiVLi2G-g0P9vylvzKSH4vybeRmBfBcUIfWi7kWgrQf2QbWTesFpXC9jYN6WVnBJf1gPFHH1mJ0HqBuLQaQ2JrGQFWWRfdNL5AHvGPCQyG-nsW7rV3r9gtNs0ImIvhB3fmC7prqJF3niYBPxu8RQhooznbmDWycH8AfuX1ZhUfwB6cJNdSBNM3bgFyHvvhW7NddtpC0quxyM6U75dDffjIeGHbwnSQroz4btGMxmZ9euEflr08LrLNop05PJUOjeM3G6Kuxlk28LeQPahgdBEECneUwGnZbIrM2QGPteJp6EoGeNup6ytt7oaJ1REJpW96mQ5AMlkH1D6l-77VQNB5c-M00tHeDQ_Go7_KoK4j0eNwt7ivsWYbo4rJLpciLh4gTNODRxfKHUyM.M410nkia_QTGJqwxSX3nxg",
           "probe": {
             "alive": true,
-            "pingMs": 496,
-            "startupMs": 1489,
-            "latencyMs": 496,
-            "width": 720,
-            "height": 304,
-            "resolution": "720×304",
-            "qualityTag": "SD",
+            "pingMs": 522,
+            "startupMs": 1781,
+            "latencyMs": 522,
+            "width": 1280,
+            "height": 534,
+            "resolution": "1280×534",
+            "qualityTag": "HD",
             "audioTag": "Dual",
             "audioCount": 2,
             "audioLanguages": [
@@ -1328,17 +1328,17 @@
       "streamingLinks": [
         {
           "serverName": "Server 1",
-          "quality": "480p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/QVFNxMrH/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2002.480p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2002.480p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=3d4a8f37d3c2c49f51a9680af520e9f4d62f5a3f17849532774bfd5e76338eaf",
+          "quality": "720p",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/S5LGUWek/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2002.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2002.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=79bfe0701b68433496bb40b90686b887544d236fb7bc15cabc57fb5bdb5ed7eb",
           "probe": {
             "alive": true,
-            "pingMs": 146,
-            "startupMs": 2289,
-            "latencyMs": 146,
-            "width": 720,
-            "height": 390,
-            "resolution": "720×390",
-            "qualityTag": "SD",
+            "pingMs": 111,
+            "startupMs": 1243,
+            "latencyMs": 111,
+            "width": 1280,
+            "height": 688,
+            "resolution": "1280×688",
+            "qualityTag": "HD",
             "audioTag": "Dual",
             "audioCount": 2,
             "audioLanguages": [
@@ -1349,17 +1349,17 @@
         },
         {
           "serverName": "Server 2",
-          "quality": "720p",
-          "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/CxFtg97yvTVYZzQD.aKLONdGQzDYu37WI9o65hh-9cc6dZyXIy6DgjWMlN1i0yeXfuTGgMGWCae5mN9e-hEzyXn6p8JMTLuAjSOoV2Pa_UU3BQVBDQutWxT3GSg4c-zfPzqtniG6CGrN4kf3rZH-uIQ_LGwzC0tIKPd1iAIGyl_OxL13dfuayjwvHH2kzhG-P2Uf05xkk5eRXLmxME-Weux4pAyFeSm03yyOyWyPLgg3OFRMb_lHQw_l1kvE6vYkUrJrXlIBMloIMLOLPDAsrYb8oCu6JJagh-_z9Lumg8RBWPbow4dC6YqjOsGO8RHHQlayCgTlQN8Sug2emVtRabIttP5tuzxjA_lLUxHilSCB8k2jER9qVq-bGcAQ3PGkRMYVSPowAIKzgRp7pkqipq9H4Y2-Nx4r4CgL1XBkJxmrS3PfP64hIN0XkFOgkQLDbqKP_wsC_1AegIegfhunLY3n0tcBn6c-uAjFbWuhQo1FmpQ1-Y8v99gY9Av0eIGJiuzatr2_lr5vGJ2xdMBdqn_puyFbGmSdagMK5TPb1blP-8Thi7YjdTgZuVeb8LCOpXbXwbhPKqlV0MMiQevQBzddeh3H1Aqe5jTd2EVcMwqiZzS5fjSqUJ22D6x4TlTa_43eiNb7Ce1ekdRkdAV0iRRVTd8RhDkUPtc3yF6txy9XZlPBiTuF3zr0gwB-ynMGh5_BaS1Vh5fC0.b9nUkFgR6UiFlseUrR4I5g",
+          "quality": "480p",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/QVFNxMrH/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2002.480p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2002.480p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=3d4a8f37d3c2c49f51a9680af520e9f4d62f5a3f17849532774bfd5e76338eaf",
           "probe": {
             "alive": true,
-            "pingMs": 295,
-            "startupMs": 2213,
-            "latencyMs": 295,
-            "width": 1280,
-            "height": 688,
-            "resolution": "1280×688",
-            "qualityTag": "HD",
+            "pingMs": 131,
+            "startupMs": 1340,
+            "latencyMs": 131,
+            "width": 720,
+            "height": 390,
+            "resolution": "720×390",
+            "qualityTag": "SD",
             "audioTag": "Dual",
             "audioCount": 2,
             "audioLanguages": [
@@ -1370,17 +1370,17 @@
         },
         {
           "serverName": "Server 3",
-          "quality": "720p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/S5LGUWek/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2002.720p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2002.720p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=79bfe0701b68433496bb40b90686b887544d236fb7bc15cabc57fb5bdb5ed7eb",
+          "quality": "480p",
+          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/QVFNxMrH/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2002.480p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2002.480p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=3d4a8f37d3c2c49f51a9680af520e9f4d62f5a3f17849532774bfd5e76338eaf",
           "probe": {
             "alive": true,
-            "pingMs": 304,
-            "startupMs": 1405,
-            "latencyMs": 304,
-            "width": 1280,
-            "height": 688,
-            "resolution": "1280×688",
-            "qualityTag": "HD",
+            "pingMs": 176,
+            "startupMs": 1563,
+            "latencyMs": 176,
+            "width": 720,
+            "height": 390,
+            "resolution": "720×390",
+            "qualityTag": "SD",
             "audioTag": "Dual",
             "audioCount": 2,
             "audioLanguages": [
@@ -1391,17 +1391,17 @@
         },
         {
           "serverName": "Server 4",
-          "quality": "480p",
-          "url": "https://35845ce4b0bc71d1f98a2f1236d3382c.r2.cloudflarestorage.com/newmlbd/media/QVFNxMrH/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab3d5fb5ea00c7134a6c8bf310ba053c%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MovieLinkBD.com%20-%20Spider.Man.2002.480p.Dual%5BHindi-English%5D.AAC.BluRay.h264.ESub.mkv%22%3B%20filename%2A%3DUTF-8%27%27MovieLinkBD.com%2520-%2520Spider.Man.2002.480p.Dual%255BHindi-English%255D.AAC.BluRay.h264.ESub.mkv&X-Amz-Signature=3d4a8f37d3c2c49f51a9680af520e9f4d62f5a3f17849532774bfd5e76338eaf",
+          "quality": "720p",
+          "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/CxFtg97yvTVYZzQD.aKLONdGQzDYu37WI9o65hh-9cc6dZyXIy6DgjWMlN1i0yeXfuTGgMGWCae5mN9e-hEzyXn6p8JMTLuAjSOoV2Pa_UU3BQVBDQutWxT3GSg4c-zfPzqtniG6CGrN4kf3rZH-uIQ_LGwzC0tIKPd1iAIGyl_OxL13dfuayjwvHH2kzhG-P2Uf05xkk5eRXLmxME-Weux4pAyFeSm03yyOyWyPLgg3OFRMb_lHQw_l1kvE6vYkUrJrXlIBMloIMLOLPDAsrYb8oCu6JJagh-_z9Lumg8RBWPbow4dC6YqjOsGO8RHHQlayCgTlQN8Sug2emVtRabIttP5tuzxjA_lLUxHilSCB8k2jER9qVq-bGcAQ3PGkRMYVSPowAIKzgRp7pkqipq9H4Y2-Nx4r4CgL1XBkJxmrS3PfP64hIN0XkFOgkQLDbqKP_wsC_1AegIegfhunLY3n0tcBn6c-uAjFbWuhQo1FmpQ1-Y8v99gY9Av0eIGJiuzatr2_lr5vGJ2xdMBdqn_puyFbGmSdagMK5TPb1blP-8Thi7YjdTgZuVeb8LCOpXbXwbhPKqlV0MMiQevQBzddeh3H1Aqe5jTd2EVcMwqiZzS5fjSqUJ22D6x4TlTa_43eiNb7Ce1ekdRkdAV0iRRVTd8RhDkUPtc3yF6txy9XZlPBiTuF3zr0gwB-ynMGh5_BaS1Vh5fC0.b9nUkFgR6UiFlseUrR4I5g",
           "probe": {
             "alive": true,
-            "pingMs": 444,
-            "startupMs": 1167,
-            "latencyMs": 444,
-            "width": 720,
-            "height": 390,
-            "resolution": "720×390",
-            "qualityTag": "SD",
+            "pingMs": 322,
+            "startupMs": 1556,
+            "latencyMs": 322,
+            "width": 1280,
+            "height": 688,
+            "resolution": "1280×688",
+            "qualityTag": "HD",
             "audioTag": "Dual",
             "audioCount": 2,
             "audioLanguages": [
@@ -1416,9 +1416,9 @@
           "url": "https://fsl-cdn.movielinkbdcdn1.workers.dev/d/a7UIqKRM0UEKqZ-Q.e7qUiqePZLObjeWqP5DX-Y9MRWl5g53eaysF8rLVA-Pn0BE_gxlj_iI4vy3opbZPJy-R6-VBo3QtzIwOMYqPVdihfAg0d8RGbFXS-UdLXZy9doBbprzh6hKUF6l5_47j9mtGJ4iylIWKN4s9nadRKjRAiep4Bioh-9V7RyLTRj8-n8sg2VRcOzh39j0hWk6QsEKseYV29HQdO_d_APqMQ87gWmO3flUb_YLUUDos682aoAbkIty9Uyym9_7nLQcttRGSb0DWiaK3FosYlAOFqpGrod12EgvMUMEOAKHRjUu8iR4i2-3XOARffTkiehqbWid7C62-nBpBnmX50Pyaw_I5tQTPYlkSkCZnY7GhMRbKvx-BbHRtguHlznUaJrR_Yae_6PgYotlzPDld39xWJEj7EG_ath3g8zKmluINdyT4WoHXMXcqkonH8zIKEIlNugDZcXua6Q4ecjKtpRn7DCWW9U8n9k0uKIdh-gZWk0UucvbqkfjhO0MNQhrCizBb4gwIbLc7YNEQK1dQClZKbxOH5nmMjwIpa9mSQOr3sdyF34ovRkRMBuyfNV5rDAU3EBp-mpOTOCZM4xu4RavXVjR2X2_do6dtrb0253m2yEJf9OeUPGW7GdMXFx1NNCBPsXpPQMLDJKz5zS1_HzwBi_uOF9z8YgyRG-1Bil6t7CZ6Pv12BfroJux4LZB1.HgfXwpgz37FGfVBmo1Svjw",
           "probe": {
             "alive": true,
-            "pingMs": 954,
-            "startupMs": 1532,
-            "latencyMs": 954,
+            "pingMs": 566,
+            "startupMs": 2045,
+            "latencyMs": 566,
             "width": 720,
             "height": 390,
             "resolution": "720×390",
